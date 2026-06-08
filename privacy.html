@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="山行记 TrailLog 隐私政策">
+  <title>山行记 TrailLog 隐私政策</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #f2f6f0;
+  --surface: #fbfdf8;
+  --ink: #203224;
+  --muted: #5e6b61;
+  --accent: #2e7047;
+  --line: rgba(32, 50, 36, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101711;
+    --surface: #172218;
+    --ink: #edf5ec;
+    --muted: #b7c4b8;
+    --accent: #79c58d;
+    --line: rgba(237, 245, 236, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+main {
+  width: min(920px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(22px, 4vw, 44px);
+}
+h1, h2, h3 {
+  line-height: 1.25;
+  margin: 1.6em 0 0.65em;
+}
+h1 {
+  margin-top: 0;
+  font-size: clamp(28px, 4vw, 42px);
+}
+h2 {
+  font-size: clamp(21px, 3vw, 28px);
+  border-top: 1px solid var(--line);
+  padding-top: 1.15em;
+}
+h3 { font-size: 18px; }
+p { margin: 0.8em 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 0.35em 0; }
+a { color: var(--accent); }
+blockquote {
+  margin: 18px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--muted);
+}
+.nav {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.nav a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+.muted { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main>
+    <nav class="nav">
+      <a href="./index.html">首页</a>
+      <a href="./privacy.html">隐私政策</a>
+      <a href="./terms.html">服务条款</a>
+    </nav>
+    <article>
+<h1>山行记 TrailLog 隐私政策</h1>
+<p>生效日期：2026 年 6 月 8 日 应用名称：山行记 TrailLog 开发者：quanrenyi 联系邮箱：myqry@163.com</p>
+<p>本隐私政策说明山行记 TrailLog 如何处理与应用功能相关的数据。山行记 TrailLog 是一款用于 GPX 轨迹导入、徒步路线查看、导航辅助、装备记录、轨迹照片关联和轨迹分享的 iOS 应用。</p>
+<p>请在使用本应用前阅读本隐私政策。如果你不同意本政策，请停止使用本应用。</p>
+<h2>1. 我们处理的数据</h2>
+<h3>1.1 轨迹与徒步数据</h3>
+<p>当你导入 GPX 文件、记录徒步或保存轨迹时，应用会处理以下数据：</p>
+<ul><li>GPX 文件中的经纬度轨迹点</li><li>海拔、时间、距离、爬升、下降、坡度等轨迹统计数据</li><li>轨迹名称、导入时间、是否计入累计徒步历程</li><li>导航中产生的当前位置、剩余距离、剩余爬升和偏航状态</li></ul>
+<p>这些数据用于展示轨迹、计算统计、辅助导航、生成分享图和整理你的徒步记录。</p>
+<h3>1.2 定位数据</h3>
+<p>应用会在以下场景使用定位数据：</p>
+<ul><li>显示你的当前位置</li><li>在导航过程中计算你与目标轨迹的关系</li><li>提供偏航提醒、剩余距离和剩余爬升估算</li><li>在你主动开始导航或记录后，支持后台持续更新导航状态</li></ul>
+<p>定位数据主要在你的设备本地处理。应用不会将你的实时位置上传到开发者服务器用于跟踪或广告。</p>
+<h3>1.3 相册与照片数据</h3>
+<p>当你使用轨迹照片关联功能时，应用会访问相册，用于：</p>
+<ul><li>查找拍摄时间与轨迹时间匹配的照片</li><li>查找照片位置与轨迹附近位置匹配的照片</li><li>创建或关联轨迹照片集</li></ul>
+<p>应用不会将你的照片上传到开发者服务器。照片仍保存在你的设备和系统相册中。</p>
+<h3>1.4 相机数据</h3>
+<p>当你在导航中打开相机辅助判断方向时，应用会请求相机权限。相机画面仅用于当前导航界面显示，不会被上传到开发者服务器。</p>
+<h3>1.5 装备数据</h3>
+<p>当你记录装备时，应用会保存以下数据：</p>
+<ul><li>装备名称、分类、价格、预计使用寿命</li><li>装备关联的轨迹</li><li>每公里成本和单次轨迹分摊成本</li></ul>
+<p>这些数据用于帮助你估算装备使用情况和成本。</p>
+<h3>1.6 购买与订阅数据</h3>
+<p>当你购买或恢复高级版订阅时，应用会通过 Apple App Store 和 StoreKit 处理购买状态。应用会在本地保存订阅权益状态，用于判断是否解锁高级版功能。</p>
+<p>付款、退款、续订和取消订阅由 Apple 处理。我们不会接收或保存你的银行卡号、支付账户密码等完整支付信息。</p>
+<h3>1.7 本地设置与偏好</h3>
+<p>应用会在本地保存以下设置：</p>
+<ul><li>应用主题色系</li><li>地图显示偏好</li><li>月度目标</li><li>导航设置</li><li>免费权益使用次数</li><li>当前未结束的导航会话状态</li></ul>
+<p>这些设置用于保持应用体验一致，例如重新打开应用后恢复导航状态或继续显示最小化地图。</p>
+<h2>2. 数据的使用目的</h2>
+<p>我们处理数据是为了提供以下功能：</p>
+<ul><li>导入、解析和展示 GPX 轨迹</li><li>计算距离、爬升、下降、海拔和坡度</li><li>提供路线规划和导航辅助</li><li>提供偏航提醒和语音提示</li><li>记录和恢复正在进行的导航</li><li>关联轨迹照片</li><li>记录装备并计算装备成本</li><li>生成轨迹分享图</li><li>判断免费版和高级版权益</li><li>改善应用稳定性和本地使用体验</li></ul>
+<h2>3. 数据存储</h2>
+<p>应用数据主要保存在你的设备本地，包括：</p>
+<ul><li>已导入轨迹</li><li>装备信息</li><li>设置与偏好</li><li>导航会话状态</li><li>免费权益使用记录</li><li>订阅权益状态</li></ul>
+<p>如果你删除应用，系统通常会删除这些本地数据。请在删除应用前自行备份重要 GPX 文件或轨迹资料。</p>
+<h2>4. 数据共享</h2>
+<p>我们不会出售你的个人数据。</p>
+<p>应用可能在以下情况下与第三方发生必要的数据处理：</p>
+<ul><li>Apple App Store：用于处理订阅购买、恢复购买、退款和订阅状态</li><li>iOS 系统服务：用于定位、相册、相机、语音播报和本地文件访问</li></ul>
+<p>除非法律要求、用户主动分享或功能必要，我们不会将你的轨迹、位置、照片或装备数据提供给第三方。</p>
+<h2>5. 用户主动分享</h2>
+<p>当你使用分享功能时，应用会生成轨迹分享图。你可以选择通过系统分享面板发送到其他应用或保存到相册。</p>
+<p>一旦你将内容分享到第三方应用，相关数据将受第三方应用的隐私政策约束。</p>
+<h2>6. 权限说明</h2>
+<h3>定位权限</h3>
+<p>用于显示当前位置、轨迹记录、导航辅助、偏航提醒和后台导航状态。</p>
+<h3>后台定位</h3>
+<p>仅在你主动开始导航或记录后使用，用于在应用退到后台时继续更新导航状态。你可以在系统设置中关闭定位权限。</p>
+<h3>相册权限</h3>
+<p>用于查找与轨迹时间和位置匹配的照片，以及创建或关联轨迹照片集。</p>
+<h3>相机权限</h3>
+<p>用于导航时打开相机辅助判断方向。</p>
+<h2>7. 儿童隐私</h2>
+<p>本应用不面向 13 岁以下儿童设计。我们不会有意收集 13 岁以下儿童的个人信息。如果你认为儿童向我们提供了个人信息，请通过本政策中的联系方式与我们联系。</p>
+<h2>8. 数据安全</h2>
+<p>我们会采用合理方式保护应用数据。但任何本地存储、系统权限或网络环境都无法保证绝对安全。请妥善保管你的设备、系统账号和备份文件。</p>
+<h2>9. 你的选择与控制</h2>
+<p>你可以通过以下方式控制数据和权限：</p>
+<ul><li>在 iOS 设置中关闭定位、相册或相机权限</li><li>在应用内删除轨迹或装备记录</li><li>在系统相册中管理照片集</li><li>在 App Store 账户中管理或取消订阅</li><li>删除应用以移除本地应用数据</li></ul>
+<h2>10. 免责声明</h2>
+<p>山行记 TrailLog 提供的路线规划、导航、偏航提醒、坡度风险识别和剩余距离估算仅供参考，不能替代专业户外导航设备、现场判断或安全保障服务。户外活动存在风险，请根据天气、路况、身体状态和当地规定谨慎出行。</p>
+<h2>11. 政策更新</h2>
+<p>我们可能会根据功能变化、法律要求或 App Store 审核要求更新本隐私政策。更新后的政策会在应用或相关网页中发布，并以新的生效日期为准。</p>
+<h2>12. 联系我们</h2>
+<p>如果你对本隐私政策或数据处理有疑问，请联系：</p>
+<p>开发者：quanrenyi 邮箱：myqry@163.com</p>
+    </article>
+  </main>
+</body>
+</html>

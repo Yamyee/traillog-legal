@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="山行记 TrailLog 法律与支持信息">
+  <title>山行记 TrailLog</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #f2f6f0;
+  --surface: #fbfdf8;
+  --ink: #203224;
+  --muted: #5e6b61;
+  --accent: #2e7047;
+  --line: rgba(32, 50, 36, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101711;
+    --surface: #172218;
+    --ink: #edf5ec;
+    --muted: #b7c4b8;
+    --accent: #79c58d;
+    --line: rgba(237, 245, 236, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+main {
+  width: min(920px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(22px, 4vw, 44px);
+}
+h1, h2, h3 {
+  line-height: 1.25;
+  margin: 1.6em 0 0.65em;
+}
+h1 {
+  margin-top: 0;
+  font-size: clamp(28px, 4vw, 42px);
+}
+h2 {
+  font-size: clamp(21px, 3vw, 28px);
+  border-top: 1px solid var(--line);
+  padding-top: 1.15em;
+}
+h3 { font-size: 18px; }
+p { margin: 0.8em 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 0.35em 0; }
+a { color: var(--accent); }
+blockquote {
+  margin: 18px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--muted);
+}
+.nav {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.nav a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+.muted { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main>
+    <nav class="nav">
+      <a href="./index.html">首页</a>
+      <a href="./privacy.html">隐私政策</a>
+      <a href="./terms.html">服务条款</a>
+    </nav>
+    <article>
+
+<h1>山行记 TrailLog</h1>
+<p class="muted">GPX 户外轨迹助手的法律与支持信息。</p>
+<h2>文档</h2>
+<ul>
+  <li><a href="./privacy.html">隐私政策</a></li>
+  <li><a href="./terms.html">服务条款</a></li>
+</ul>
+<h2>支持</h2>
+<p>如需技术支持，请通过隐私政策或服务条款中的联系邮箱与开发者联系。</p>
+
+    </article>
+  </main>
+</body>
+</html>
